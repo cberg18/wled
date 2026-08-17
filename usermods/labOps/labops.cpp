@@ -86,14 +86,14 @@ public:
       // Initialization logic if needed
       PinManager::allocatePin(BUTTON_KB_PIN, true, PinOwner::UM_Unspecified);
       PinManager::allocatePin(BUTTON_HS_PIN, true, PinOwner::UM_Unspecified);
-      
+
       // Initialize both pins to LOW (idle state)
       pinMode(BUTTON_KB_PIN, OUTPUT);
       digitalWrite(BUTTON_KB_PIN, LOW);
-      
+
       pinMode(BUTTON_HS_PIN, OUTPUT);
       digitalWrite(BUTTON_HS_PIN, LOW);
-      
+
       desk.init();
       initDone = true;
     }
