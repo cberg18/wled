@@ -1,0 +1,5 @@
+{
+  "name": "standing_desk",
+  "build": { "libArchive": false },
+  "dependencies": {}
+}
