@@ -1,0 +1,4 @@
+{
+  "name": "rack_controller",
+  "build": { "libArchive": false }
+}

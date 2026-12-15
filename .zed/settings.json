@@ -4,6 +4,9 @@
       "binary": {
         "arguments": ["--background-index", "--query-driver=**"],
       },
+      "initialization_options": {
+        "compilationDatabasePath": "/home/cberg18/Documents/code/wled",
+      },
     },
   },
 }
